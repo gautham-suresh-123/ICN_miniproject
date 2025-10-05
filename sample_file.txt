@@ -1,0 +1,4 @@
+AI-Powered Peer-to-Peer File Transfer System with Dynamic Speed Prediction
+
+Abstract / Objective:
+The objective of this project is to develop an intelligent peer-to-peer (P2P) file transfer system that leverages artificial intelligence to monitor and optimize data transmission speed. The system continuously measures real-time transfer speeds from multiple peers, applies machine learning (Linear Regression) to predict upcoming bandwidth performance, and dynamically recommends the optimal peer for the next transfer. This AI-enhanced approach ensures efficient bandwidth utilization, minimizes latency, and improves reliability in distributed file sharing environments. The project demonstrates the integration of networking principles with predictive analytics for smarter communication systems.`
